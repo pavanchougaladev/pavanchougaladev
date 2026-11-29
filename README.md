@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:24283B,75:7AA2F7,100:BB9AF7&height=220&section=header&text=PAVAN%20CHOUGALA&fontSize=42&fontColor=C0CAF5&fontAlignY=38&desc=AI%20%7C%20COMPUTER%20VISION%20%7C%203D%20RECONSTRUCTION&descSize=13&descAlignY=58&animation=fadeIn" alt="Profile banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:24283B,75:7AA2F7,100:BB9AF7&height=220&section=header&text=PAVAN%20CHOUGALA&fontSize=42&fontColor=C0CAF5&fontAlignY=38&desc=AI%20%7C%20COMPUTER%20VISION%20%7C%203D%20RECONSTRUCTION%20%7C%20DATA%20ANALYST&descSize=13&descAlignY=58&animation=fadeIn" alt="Profile banner"/>
 
 <br/>
 
