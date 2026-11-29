@@ -1,39 +1,35 @@
-
-<!-- ===================================================== -->
-<!-- PAVAN CHOUGALA | ANIMATED GITHUB PROFILE README       -->
-<!-- Theme: Tokyo Night | AI / Computer Vision / 3D        -->
-<!-- ===================================================== -->
+# =====================================================
+# PAVAN CHOUGALA | GITHUB PROFILE README
+# Theme: Tokyo Night | AI / Computer Vision / 3D
+# =====================================================
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:24283B,75:7AA2F7,100:BB9AF7&height=220&section=header&text=PAVAN%20CHOUGALA&fontSize=42&fontColor=C0CAF5&fontAlignY=38&desc=AI%20%7C%20COMPUTER%20VISION%20%7C%203D%20RECONSTRUCTION&descSize=13&descAlignY=58&animation=fadeIn" alt="Animated profile banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:24283B,75:7AA2F7,100:BB9AF7&height=220&section=header&text=PAVAN%20CHOUGALA&fontSize=42&fontColor=C0CAF5&fontAlignY=38&desc=AI%20%7C%20COMPUTER%20VISION%20%7C%203D%20RECONSTRUCTION&descSize=13&descAlignY=58&animation=fadeIn" alt="Profile banner"/>
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=800&height=55&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Turning+Images+into+3D+Insights+%F0%9F%8C%8C;Exploring+Computer+Vision+%26+Deep+Learning+%F0%9F%A7%A0;Engineering+Ideas+into+Reality+%E2%9A%A1" alt="Animated typing introduction"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=800&height=55&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Turning+Images+into+3D+Insights+%F0%9F%8C%8C;Exploring+Computer+Vision+%26+Deep+Learning+%F0%9F%A7%A0;Engineering+Ideas+into+Reality+%E2%9A%A1" alt="Typing animation"/>
 
 <br/>
 
 <a href="https://github.com/pavan20066002-blip">
-  <img src="https://img.shields.io/badge/GitHub-Profile-1A1B27?style=for-the-badge&logo=github&logoColor=C0CAF5"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-1A1B27?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/pavan-chougala-1a0050367">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn"/>
 </a>
 <a href="mailto:pavan.20066002@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-1A1B27?style=for-the-badge&logo=gmail&logoColor=F7768E"/>
+<img src="https://img.shields.io/badge/Email-Contact-1A1B27?style=for-the-badge&logo=gmail&logoColor=F7768E" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=pavanchougaladev&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=pavan20066002-blip&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
-
 
 ## `01` — About Me
 
@@ -47,23 +43,23 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-7AA2F7?style=for-the-badge&logo=ai&logoColor=white" />
-<img src="https://img.shields.io/badge/Computer%20Vision-BB9AF7?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/3D%20Reconstruction-7DCFFF?style=for-the-badge&logo=blender&logoColor=black" />
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-7AA2F7?style=for-the-badge&logo=ai&logoColor=white" alt="Artificial Intelligence"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-BB9AF7?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"/>
+<img src="https://img.shields.io/badge/3D%20Reconstruction-7DCFFF?style=for-the-badge&logo=blender&logoColor=black" alt="3D Reconstruction"/>
 
 </div>
 
 ### 🧠 What I Do
 
-- 🤖 Explore machine learning, deep learning, and intelligent systems.
+- 🤖 Explore Machine Learning, Deep Learning, and intelligent systems.
 - 🩻 Develop **Anato3D** for patient-specific 3D reconstruction from DICOM imaging data.
 - 🌕 Explore **CLARITY3D** for lunar image correspondence and surface analysis.
-- 🔬 Work with computer vision, image registration, and scientific visualization.
+- 🔬 Work with Computer Vision, Image Registration, and scientific visualization.
 - ⚙️ Build practical AI applications and reliable backend systems.
 
 ### 🎯 My Current Goal
 
-To turn research concepts into practical, measurable software solutions through experimentation, engineering, and continuous learning.
+Turning research concepts into practical, measurable software solutions through experimentation, engineering, and continuous learning.
 
 ---
 
@@ -72,7 +68,7 @@ To turn research concepts into practical, measurable software solutions through 
 <div align="center">
 
 <a href="https://github.com/pavan20066002-blip?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-PROJECTS-7AA2F7?style=for-the-badge&logo=github&logoColor=1A1B27"/>
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-7AA2F7?style=for-the-badge&logo=github&logoColor=1A1B27" alt="Explore projects"/>
 </a>
 
 </div>
@@ -84,15 +80,16 @@ To turn research concepts into practical, measurable software solutions through 
 <h3 align="center">🩻 Anato3D</h3>
 
 <div align="center">
-<img src="https://img.shields.io/badge/Domain-MedTech-7AA2F7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-3D%20Reconstruction-BB9AF7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Domain-MedTech-7AA2F7?style=flat-square" alt="MedTech"/>
+<img src="https://img.shields.io/badge/Focus-3D%20Reconstruction-BB9AF7?style=flat-square" alt="3D Reconstruction"/>
 </div>
 
-**Patient-specific 3D anatomical reconstruction**
+**Patient-Specific 3D Anatomical Reconstruction**
 
-Transform spatially related DICOM image slices into 3D anatomical models while preserving image geometry and spacing.
+A project focused on transforming spatially related DICOM image slices into 3D anatomical models while preserving image geometry and spatial information.
 
-**Areas of focus**
+**Focus Areas**
+
 - DICOM ingestion and metadata parsing
 - Slice orientation and spatial alignment
 - 3D volume reconstruction
@@ -101,26 +98,28 @@ Transform spatially related DICOM image slices into 3D anatomical models while p
 <div align="center">
 
 <a href="https://github.com/pavan20066002-blip?tab=repositories">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-24283B?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-24283B?style=for-the-badge&logo=github" alt="Explore repositories"/>
 </a>
 
 </div>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3 align="center">🌕 CLARITY3D</h3>
 
 <div align="center">
-<img src="https://img.shields.io/badge/Domain-SpaceTech-7AA2F7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Computer%20Vision-BB9AF7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Domain-SpaceTech-7AA2F7?style=flat-square" alt="Space Technology"/>
+<img src="https://img.shields.io/badge/Focus-Computer%20Vision-BB9AF7?style=flat-square" alt="Computer Vision"/>
 </div>
 
-**Lunar image correspondence and surface analysis**
+**Lunar Image Correspondence & Surface Analysis**
 
-Explore robust feature matching and image registration across lunar imagery with differences in illumination, scale, and viewpoint.
+A project exploring robust feature matching and image registration across lunar imagery with variations in illumination, scale, and viewpoint.
 
-**Areas of focus**
+**Focus Areas**
+
 - Multimodal image correspondence
 - Feature detection and matching
 - Geometric image alignment
@@ -129,7 +128,7 @@ Explore robust feature matching and image registration across lunar imagery with
 <div align="center">
 
 <a href="https://github.com/pavan20066002-blip?tab=repositories">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-24283B?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-24283B?style=for-the-badge&logo=github" alt="Explore repositories"/>
 </a>
 
 </div>
@@ -138,30 +137,30 @@ Explore robust feature matching and image registration across lunar imagery with
 </tr>
 </table>
 
-> **Note:** Replace the generic project links above with each project's direct repository URL once available. These descriptions are project summaries, not claims that every feature is already implemented.
-
 ---
 
 ## `03` — Tech Arsenal
 
 <div align="center">
 
-### Programming Languages
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,c,java,html,css,js&theme=dark" alt="Programming language icons"/>
+<img src="https://skillicons.dev/icons?i=python,c,java,html,css,js&theme=dark" alt="Programming languages"/>
 
-### AI / ML / Computer Vision
+### 🤖 AI / ML / Computer Vision
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="AI and computer vision tools"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="AI and computer vision"/>
 
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white"/>
+<br/>
 
-### Backend / Databases / Tools
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"/>
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,mysql,mongodb,firebase,supabase,redis,git,github,figma&theme=dark" alt="Backend and development tools"/>
+### ⚙️ Backend / Databases / Tools
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,mysql,mongodb,firebase,supabase,redis,git,github,figma&theme=dark" alt="Backend, databases and tools"/>
 
 </div>
 
@@ -171,21 +170,13 @@ Explore robust feature matching and image registration across lunar imagery with
 
 <div align="center">
 
-<a href="https://github.com/pavan20066002-blip">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pavan20066002-blip&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/pavan20066002-blip">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavan20066002-blip&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
-</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=pavan20066002-blip&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavan20066002-blip&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pavan20066002-blip&theme=tokyonight" alt="GitHub contribution summary"/>
-
-<br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pavan20066002-blip&theme=tokyonight" alt="Repositories by language"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pavan20066002-blip&theme=tokyonight" alt="Most committed languages"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pavan20066002-blip&theme=tokyonight" alt="Profile details"/>
 
 </div>
 
@@ -195,7 +186,7 @@ Explore robust feature matching and image registration across lunar imagery with
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=pavan20066002-blip&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=pavan20066002-blip&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
 
 </div>
 
@@ -205,7 +196,7 @@ Explore robust feature matching and image registration across lunar imagery with
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pavan20066002-blip&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=f7768e&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pavan20066002-blip&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=f7768e&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution graph"/>
 
 </div>
 
@@ -244,15 +235,15 @@ Explore robust feature matching and image registration across lunar imagery with
 **Turning complex data into meaningful solutions — one commit at a time.**
 
 <a href="https://github.com/pavan20066002-blip">
-  <img src="https://img.shields.io/badge/Follow%20My%20Journey-7AA2F7?style=for-the-badge&logo=github&logoColor=1A1B27"/>
+<img src="https://img.shields.io/badge/Follow%20My%20Journey-7AA2F7?style=for-the-badge&logo=github&logoColor=1A1B27" alt="Follow my journey"/>
 </a>
 
 <a href="https://www.linkedin.com/in/pavan-chougala-1a0050367">
-  <img src="https://img.shields.io/badge/Let's%20Connect-BB9AF7?style=for-the-badge&logo=linkedin&logoColor=1A1B27"/>
+<img src="https://img.shields.io/badge/Let's%20Connect-BB9AF7?style=for-the-badge&logo=linkedin&logoColor=1A1B27" alt="Connect on LinkedIn"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,50:7AA2F7,100:0D1117&height=120&section=footer" alt="Decorative animated footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,50:7AA2F7,100:0D1117&height=120&section=footer" alt="Footer banner"/>
 
 </div>
