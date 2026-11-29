@@ -123,7 +123,7 @@ A project exploring robust feature matching and image registration across lunar 
 
 <div align="center">
 
-<a href="https://github.com/pavan20066002-blip?tab=repositories">
+<a href="https://github.com/pavanchougaladev/CLARITY-AI.git?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-24283B?style=for-the-badge&logo=github" alt="Explore repositories"/>
 </a>
 
