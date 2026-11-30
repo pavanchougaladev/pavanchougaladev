@@ -166,13 +166,13 @@ A project exploring robust feature matching and image registration across lunar 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=pavan20066002-blip&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=pavanchougaladev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavan20066002-blip&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavanchougaladev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pavan20066002-blip&theme=tokyonight" alt="Profile details"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pavanchougaladev&theme=tokyonight" alt="Profile details"/>
 
 </div>
 
@@ -182,7 +182,7 @@ A project exploring robust feature matching and image registration across lunar 
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=pavan20066002-blip&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=pavanchougaladev&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
 
 </div>
 
@@ -192,7 +192,7 @@ A project exploring robust feature matching and image registration across lunar 
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pavan20066002-blip&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=f7768e&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pavanchougaladev&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=f7768e&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution graph"/>
 
 </div>
 
@@ -202,7 +202,7 @@ A project exploring robust feature matching and image registration across lunar 
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=pavan20066002-blip&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=4" alt="GitHub trophies"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=pavanchougaladev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=4" alt="GitHub trophies"/>
 
 </div>
 
@@ -230,7 +230,7 @@ A project exploring robust feature matching and image registration across lunar 
 
 **Turning complex data into meaningful solutions — one commit at a time.**
 
-<a href="https://github.com/pavan20066002-blip">
+<a href="https://github.com/pavanchougaladev">
 <img src="https://img.shields.io/badge/Follow%20My%20Journey-7AA2F7?style=for-the-badge&logo=github&logoColor=1A1B27" alt="Follow my journey"/>
 </a>
 
