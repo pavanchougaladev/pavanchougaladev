@@ -192,7 +192,7 @@ A project exploring robust feature matching and image registration across lunar 
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pavanchougaladev&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=f7768e&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graphusername=pavanchougaladev&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=f7768e&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution graph"/>
 
 </div>
 
