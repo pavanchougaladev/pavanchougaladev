@@ -7,7 +7,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=800&height=55&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Turning+Images+into+3D+Insights+%F0%9F%8C%8C;Exploring+Computer+Vision+%26+Deep+Learning+%F0%9F%A7%A0;Engineering+Ideas+into+Reality+%E2%9A%A1;Experiencing+Machine+Learning+%F0%9f%A4%96" alt="Typing animation"/>
 <br/>
 
-<a href="https://github.com/pavan20066002-blip">
+<a href="https://github.com/pavanchougaladev">
 <img src="https://img.shields.io/badge/GitHub-Profile-1A1B27?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/pavan-chougala-1a0050367">
@@ -19,7 +19,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=pavan20066002-blip&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=pavanchougaladev&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
