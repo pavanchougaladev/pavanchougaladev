@@ -4,8 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=800&height=55&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Turning+Images+into+3D+Insights+%F0%9F%8C%8C;Exploring+Computer+Vision+%26+Deep+Learning+%F0%9F%A7%A0;Engineering+Ideas+into+Reality+%E2%9A%A1" alt="Typing animation"/>
-
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=800&height=55&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Turning+Images+into+3D+Insights+%F0%9F%8C%8C;Exploring+Computer+Vision+%26+Deep+Learning+%F0%9F%A7%A0;Engineering+Ideas+into+Reality+%E2%9A%A1;Experiencing+Machine+Learning+%F0%9f%A4%96" alt="Typing animation"/>
 <br/>
 
 <a href="https://github.com/pavan20066002-blip">
