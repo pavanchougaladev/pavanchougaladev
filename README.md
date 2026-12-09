@@ -39,7 +39,7 @@
 
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-7AA2F7?style=for-the-badge&logo=ai&logoColor=white" alt="Artificial Intelligence"/>
 <img src="https://img.shields.io/badge/Computer%20Vision-BB9AF7?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-7DCFFF?style=for-the-badge&logo=blender&logoColor=black" alt="3D Reconstruction"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-7DCFFF?style=for-the-badge&logo=gear&logoColor=black" alt="Machine Learning"/>
 <img src="https://img.shields.io/badge/Data%20Analyst-7AA2F7?style=for-the-badge&logo=ai&logoColor=white" alt="Data Analyst"/>
 
 </div>
