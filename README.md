@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:24283B,75:7AA2F7,100:BB9AF7&height=220&section=header&text=PAVAN%20CHOUGALA&fontSize=42&fontColor=C0CAF5&fontAlignY=38&desc=AI%20%7C%20COMPUTER%20VISION%20%7C%203D%20RECONSTRUCTION%20%7C%20DATA%20ANALYST&descSize=13&descAlignY=58&animation=fadeIn" alt="Profile banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:24283B,75:7AA2F7,100:BB9AF7&height=220&section=header&text=PAVAN%20CHOUGALA&fontSize=42&fontColor=C0CAF5&fontAlignY=38&desc=AI%20%7C%20COMPUTER%20VISION%20%7C%20Machine%20Learning%20%7C%20DATA%20ANALYST&descSize=13&descAlignY=58&animation=fadeIn" alt="Profile banner"/>
 
 <br/>
 
@@ -33,13 +33,13 @@
 
 🎓 Computer Science and Engineering Undergraduate · Class of 2028
 
-🤖 AI/ML Developer | Computer Vision | 3D Reconstruction  |  DATA ANALYST
+🤖 AI/ML Developer | Computer Vision | Machine Learning  |  DATA ANALYST
 
 <br/>
 
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-7AA2F7?style=for-the-badge&logo=ai&logoColor=white" alt="Artificial Intelligence"/>
 <img src="https://img.shields.io/badge/Computer%20Vision-BB9AF7?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"/>
-<img src="https://img.shields.io/badge/3D%20Reconstruction-7DCFFF?style=for-the-badge&logo=blender&logoColor=black" alt="3D Reconstruction"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-7DCFFF?style=for-the-badge&logo=blender&logoColor=black" alt="3D Reconstruction"/>
 <img src="https://img.shields.io/badge/Data%20Analyst-7AA2F7?style=for-the-badge&logo=ai&logoColor=white" alt="Data Analyst"/>
 
 </div>
