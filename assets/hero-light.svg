@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img"><defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7F5FF"/><stop offset="1" stop-color="#EDE9FF"/></linearGradient>
+      <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7C5CFC"/><stop offset=".55" stop-color="#24C7D9"/><stop offset="1" stop-color="#FF79B0"/></linearGradient>
+      <radialGradient id="glow"><stop stop-color="#7C5CFC" stop-opacity=".34"/><stop offset="1" stop-color="#7C5CFC" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect x="1" y="1" width="1198" height="278" rx="26" fill="url(#bg)" stroke="#D9D1F5" stroke-width="2"/>
+    <circle cx="1040" cy="64" r="210" fill="url(#glow)"/>
+    <circle cx="1115" cy="210" r="125" fill="none" stroke="url(#acc)" stroke-opacity=".35" stroke-width="2"/>
+    <circle cx="1115" cy="210" r="90" fill="none" stroke="url(#acc)" stroke-opacity=".23" stroke-width="2" stroke-dasharray="7 11"/>
+    <path d="M840 0 L1200 0 L1200 280 L1030 280 Z" fill="url(#acc)" opacity=".07"/>
+    <path d="M0 226 C180 180 280 274 470 230 S760 200 950 246" fill="none" stroke="url(#acc)" stroke-opacity=".48" stroke-width="2"/>
+    <g fill="#5C527E" opacity=".45"><circle cx="920" cy="45" r="3"/><circle cx="960" cy="85" r="2"/><circle cx="1080" cy="125" r="3"/><circle cx="1150" cy="68" r="2"/><circle cx="1015" cy="235" r="3"/></g>
+    <rect x="54" y="45" width="10" height="10" rx="3" fill="#24C7D9"/><text x="80" y="55" font-family="Inter,Arial,sans-serif" font-size="15" letter-spacing="4" font-weight="700" fill="#5C527E">AI ENGINEERING · COMPUTER VISION</text>
+    <text x="52" y="133" font-family="Inter,Arial,sans-serif" font-size="53" font-weight="800" letter-spacing="-1.5" fill="#20163D">PAVAN CHOUGALA</text>
+    <rect x="55" y="158" width="420" height="5" rx="2.5" fill="url(#acc)"/>
+    <text x="56" y="202" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="600" fill="#5C527E">Building intelligent systems from complex data.</text>
+    <text x="56" y="239" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="1.1" fill="#5C527E">MACHINE LEARNING  /  3D RECONSTRUCTION  /  DATA</text>
+    <g transform="translate(1000 70)"><rect x="0" y="0" width="112" height="112" rx="24" fill="none" stroke="url(#acc)" stroke-width="2"/><path d="M25 73 L42 44 L59 62 L86 29" fill="none" stroke="url(#acc)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="86" cy="29" r="6" fill="#FF79B0"/><path d="M25 86 H88" stroke="#5C527E" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/></g></svg>

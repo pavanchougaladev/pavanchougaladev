@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="58" viewBox="0 0 240 58" role="img"><rect x="1" y="1" width="238" height="56" rx="14" fill="#211B36" stroke="#493D70" stroke-width="2"/>
+    <rect x="1" y="1" width="7" height="56" rx="3" fill="#0A8FD7"/>
+    <circle cx="34" cy="29" r="14" fill="#0A8FD7"/><text x="34" y="34" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#FFFFFF">in</text>
+    <text x="59" y="25" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="1.2" fill="#F4F1FF">LINKEDIN</text>
+    <text x="59" y="41" font-family="Inter,Arial,sans-serif" font-size="10" fill="#F4F1FF" opacity=".7">Connect with me</text>
+    <path d="M213 24 l7 5 -7 5" fill="none" stroke="#0A8FD7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>

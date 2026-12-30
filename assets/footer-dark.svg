@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" role="img"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7C5CFC"/><stop offset=".5" stop-color="#24C7D9"/><stop offset="1" stop-color="#FF79B0"/></linearGradient></defs>
+    <rect x="1" y="1" width="1198" height="150" rx="24" fill="#171426" stroke="#41365F" stroke-width="2"/>
+    <path d="M0 27 C170 84 310 1 480 45 S800 95 980 37 S1120 14 1200 45" fill="none" stroke="url(#g)" stroke-opacity=".42" stroke-width="2"/>
+    <text x="600" y="80" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800" fill="#F4F1FF">THANKS FOR STOPPING BY</text>
+    <text x="600" y="111" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" fill="#B8AEDB">Learning, building, testing, and improving — one commit at a time.</text>
+    <rect x="532" y="127" width="136" height="4" rx="2" fill="url(#g)"/></svg>
