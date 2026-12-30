@@ -153,6 +153,6 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg"/><img src="./assets/footer-light.svg" width="100%" alt="Thanks for visiting — Pavan Chougala"/></picture>
 </p>
-#� �p�a�v�a�n�c�h�o�u�g�a�l�a�d�e�v�
+#� pavanchougaladev
 �
 �
