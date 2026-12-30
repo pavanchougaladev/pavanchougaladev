@@ -55,8 +55,8 @@
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/pavanchougaladev/PricePulse-AI">
-        <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pricepulse-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/card-pricepulse-light.svg"/><img src="./assets/card-pricepulse-light.svg" width="100%" alt="PricePulse-AI — adaptive retail pricing"/></picture>
+      <a href="https://github.com/pavanchougaladev/Kshetrikah.git">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pricepulse-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/card-pricepulse-light.svg"/><img src="./assets/card-Kshetrikah-light.svg" width="100%" alt="AI-powered crop disease detection and smart farm management platform for Indian farmers."/></picture>
       </a>
     </td>
     <td width="50%">
@@ -153,5 +153,6 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg"/><img src="./assets/footer-light.svg" width="100%" alt="Thanks for visiting — Pavan Chougala"/></picture>
 </p>
-#   p a v a n c h o u g a l a d e v  
- 
+#� �p�a�v�a�n�c�h�o�u�g�a�l�a�d�e�v�
+�
+�
